@@ -1,4 +1,5 @@
 # Caesar Cipher in Python
+[![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://python.org)
 
 This project is a complete implementation of the **Caesar Cipher** algorithm using Python.  
 It supports both **encryption** and **decryption** through separate, clearly defined functions.
